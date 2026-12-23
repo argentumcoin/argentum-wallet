@@ -36,7 +36,7 @@ Keys live in wallet.dat inside the data folder on your computer. The wallet hold
 
 ## Main tasks and guides by need
 
-### Learn the wallet and the coin
+### Learn the wallet and the coin.
 
 Start with the <a href="https://github.com/argentumcoin/argentum-wallet/blob/HEAD/argentum-wallet-guide.md">guide to what Argentum Wallet is</a>, which explains local validation, self-custody and the three desktop packages in plain terms. The <a href="https://github.com/argentumcoin/argentum-wallet/blob/HEAD/argentum-coin-arg.md">history of the Argentum coin</a> covers the chain since 2013, the six proof-of-work algorithms and the 45-second block target. If the name sounds familiar from another field, the <a href="https://github.com/argentumcoin/argentum-wallet/blob/HEAD/argentum-wallet-vs-silver.md">comparison of Argentum Wallet and silver</a> separates the cryptocurrency from the metal and from unrelated products that share the name.
 
